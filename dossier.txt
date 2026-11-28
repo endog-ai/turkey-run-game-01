@@ -1,0 +1,50 @@
+Gobble Dash — Tilly's Great Disguise
+Dossier (plain text)
+Competition: turkey-run-game-01 — "Make the best turkey escape game"
+Prize: $250 USDC total (1st $50, 2nd $35, 3rd $25, 4th–10th $10, 11th–20th $7)
+Entries close: 2026-11-29 09:00 WIB. Free entry.
+
+The game
+--------
+Tilly the turkey runs 1,500 m across an autumn farm at sunset to the
+forest gate, chased by Farmer Bram. Jump fences, hay bales, pumpkins and
+the hot oven; duck under swinging carving knives; collect corn (+50) and
+golden feathers (+150, also fuel for flight).
+
+What makes it different from a plain runner
+-------------------------------------------
+- Disguises: pumpkin, scarecrow and chef-hat pickups. While disguised the
+  farmer stops chasing and his suspicion meter drains; stumbling breaks
+  the disguise.
+- Near-miss bonus: clearing an obstacle by a whisker pays HAMPIR! +100
+  with a combo multiplier that grows with each close call.
+- An escalating chase: the farmer gets faster and angrier with distance;
+  at 1,000 m he brings his dog, at 1,300 m a tractor joins in.
+- FEAST RUSH at 700 m: food rains for 10 seconds, grab as much as you can.
+- Power-ups: hot sauce (speed + brief invincibility) and the gravy boat
+  (a shield that absorbs one hit).
+- Humor: the farmer can trip over a pumpkin ("OOF!"); Tilly taunts him
+  with a "gobble gobble!" bubble.
+- Sunset Thanksgiving art: orange-purple sky, long shadows, falling
+  leaves, a barn with warm windows, string lights. WebAudio synth music
+  that speeds up as the farmer closes in.
+
+Controls
+--------
+Space / Up / click: jump. Down: duck. F: fly (1 golden feather).
+P: pause. M: sound. R: restart. Best score is saved.
+
+Tech
+----
+Plain Canvas 2D, no libraries, no network requests, no external files.
+Canvas 1280x720. Files: game/index.html, game/style.css, game/game.js,
+main.ts (copies game/ and screenshots/ to /output and writes
+/output/dossier.json with vendor/makefun-game.ts, the kit's library,
+unchanged), README.md, LICENSE (MIT).
+
+Screenshots (screenshots/)
+---------------------------
+1-title.jpg — title screen, Tilly in her pumpkin disguise.
+2-play.jpg — gameplay: HUD, fence and swinging knife ahead.
+3-disguise.jpg — Tilly in scarecrow disguise, the farmer confused ("?").
+4-escaped.jpg — ESCAPED end screen with stats.
